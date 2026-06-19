@@ -5,6 +5,8 @@
 The **Ree4.5** model family was created by **aaayafuj (Yafet Yohannes)** as part of the long-term development of lightweight and efficient artificial intelligence systems.
 
 While the project vision, architecture, model design, and development direction originate from the creator, the actual training process may involve different contributors depending on the model version and release.
+* <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/4d44c5c4-ed6f-4d2b-a24e-d6f15c07fc98" />
+* <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/aca1daea-5251-459a-a62c-cd3165c9d9cd" />
 
 ---
 
@@ -23,7 +25,7 @@ While the project vision, architecture, model design, and development direction 
 
 The following roles may participate during the development of Ree models.
 
-## 🧠 Model Architect
+## 🧠 Model Architect <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/153c8d32-a3a4-4722-9c5d-276b939674f2" />
 
 Responsible for:
 
